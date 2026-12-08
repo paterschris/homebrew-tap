@@ -1,6 +1,6 @@
 cask "lathe" do
-  version "1.24.0"
-  sha256 "587d626d632860aaf6e3309c22e68012af2f168c818e77b368823eaeb94d2b22"
+  version "1.28.0"
+  sha256 "d7392188486c32d932b7e7cbfd082da1d5e895a19d2fe649f6e628f4c6540181"
 
   url "https://github.com/paterschris/lathe/releases/download/v#{version}/Lathe-#{version}-aarch64-macos.zip"
   name "Lathe"
